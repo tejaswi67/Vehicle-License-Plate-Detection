@@ -1,4 +1,8 @@
-# Quality-Ranked Frame Buffering, Deferred Recognition and Two-Tier Voting for Video Licence Plate Recognition
+# Quality-Ranked Frame Buffering, Deferred Recognition and Two-Tier Voting for Video Licence Plate Recognition 
+## IJCDS paper (revision, Dec 2026)
+For "Quality-Aware Frame Selection and Two-Tier Voting for Video-Based Licence Plate
+Recognition under Adverse Conditions", use `best_license_plate_model.pt` (YOLO26n) and the
+code and results in the `ijcds_revision/` folder.
 
 Code and trained detector for the paper *"A reproducible method for licence plate recognition in traffic video using quality-ranked frame buffering, deferred recognition and two-tier voting"* (submitted to MethodsX).
 
