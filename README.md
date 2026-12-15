@@ -6,7 +6,9 @@ deferred recognition and two-tier voting.
 ## Recognition evaluation (revision, Dec 2026)
 The evaluation code and summary results for the recognition experiments (YOLO26n detector
 `best_license_plate_model.pt`, four recognition strategies, buffer-size sweep, voting tiers and
-OCR-call counts) are in the `ijcds_revision/` folder.
+OCR-call counts) are in the `recognition_evaluation/` folder.
+
+The pipeline reads a traffic video and returns one licence plate string per tracked plate:
 
 Code and trained detector for video licence plate recognition using quality-ranked frame buffering, deferred recognition and two-tier voting.
 
