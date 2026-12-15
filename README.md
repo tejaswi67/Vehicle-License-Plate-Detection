@@ -10,10 +10,6 @@ OCR-call counts) are in the `recognition_evaluation/` folder.
 
 The pipeline reads a traffic video and returns one licence plate string per tracked plate:
 
-Code and trained detector for video licence plate recognition using quality-ranked frame buffering, deferred recognition and two-tier voting.
-
-The pipeline reads a traffic video and returns one licence plate string per tracked plate:
-
 1. **Detection** – a single-class (`LP`) YOLO26n detector localises plates in each frame.
 2. **Tracking** – ByteTrack assigns a persistent identity to each plate.
 3. **Quality-aware buffering** – every crop is scored on sharpness, exposure and size; the five best crops per plate are kept.
